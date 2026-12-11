@@ -9,3 +9,4 @@ backend/src/main/resources/application-local.properties
 .idea/
 *.log
 .DS_Store
+graphify-out/cache/
