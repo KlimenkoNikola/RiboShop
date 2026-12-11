@@ -1,0 +1,11 @@
+node_modules/
+dist/
+frontend/node_modules/
+frontend/dist/
+backend/build/
+backend/.gradle/
+backend/uploads/
+backend/src/main/resources/application-local.properties
+.idea/
+*.log
+.DS_Store

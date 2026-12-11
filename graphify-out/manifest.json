@@ -1,0 +1,530 @@
+{
+  "backend/build.gradle": {
+    "mtime": 1797010542.537217,
+    "seen": 1797011512.8641477,
+    "ast_hash": "deb38fcd073e940395c04be1b68aaebc",
+    "semantic_hash": ""
+  },
+  "backend/gradlew": {
+    "mtime": 1797006434.0,
+    "seen": 1797011512.8641524,
+    "ast_hash": "a43be8432bac3ffd05b3769aa42fe996",
+    "semantic_hash": ""
+  },
+  "backend/settings.gradle": {
+    "mtime": 1797006434.0,
+    "seen": 1797011512.8641543,
+    "ast_hash": "fc4adb4559af1e3f64aa903a3044b748",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/RiboshopApplication.java": {
+    "mtime": 1797006434.0,
+    "seen": 1797011512.8641553,
+    "ast_hash": "b9bbe6f00cf9e636117b13e49ec19dae",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/config/AdminSeeder.java": {
+    "mtime": 1797010807.8262792,
+    "seen": 1797011512.8641565,
+    "ast_hash": "bda8bb2725648b4ab673e824e0f3cc17",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/config/JwtAuthFilter.java": {
+    "mtime": 1797010797.5744927,
+    "seen": 1797011512.8641572,
+    "ast_hash": "6bc45af5e92fe27a5a87c01c2d3426c9",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/config/JwtService.java": {
+    "mtime": 1797010795.107084,
+    "seen": 1797011512.864158,
+    "ast_hash": "4cc22cc0c86ccf49fffa5101c2207e7f",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/config/SecurityConfig.java": {
+    "mtime": 1797010815.5283039,
+    "seen": 1797011512.8641586,
+    "ast_hash": "060865d211019a7f92f2bc5189c09ea7",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/config/WebConfig.java": {
+    "mtime": 1797010805.6877933,
+    "seen": 1797011512.8641596,
+    "ast_hash": "cea69c8f4ed28ae8802b5e5495ef8806",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/domain/AuditLog.java": {
+    "mtime": 1797010653.0498967,
+    "seen": 1797011512.8641603,
+    "ast_hash": "307df0a71bc60662c9e0165ef6f05a70",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/domain/Cart.java": {
+    "mtime": 1797010636.5797553,
+    "seen": 1797011512.864161,
+    "ast_hash": "708d5c49ea74d29df3589a85b287011f",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/domain/CartItem.java": {
+    "mtime": 1797010638.4174027,
+    "seen": 1797011512.8641617,
+    "ast_hash": "d38ed5f8b0b6ef1916cc8b60acb02afd",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/domain/Category.java": {
+    "mtime": 1797010623.8248153,
+    "seen": 1797011512.8641624,
+    "ast_hash": "13d3766c59df3427d9d508628d14a28a",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/domain/ContactMessage.java": {
+    "mtime": 1797010654.6258132,
+    "seen": 1797011512.8641634,
+    "ast_hash": "895dac91153dd287ce726b170259194d",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/domain/CustomerOrder.java": {
+    "mtime": 1797010646.2759204,
+    "seen": 1797011512.8641639,
+    "ast_hash": "a4934ada7d279e1a85e28266d7330144",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/domain/DiscountHistory.java": {
+    "mtime": 1797010634.638238,
+    "seen": 1797011512.8641646,
+    "ast_hash": "54fc7004b0952a870be81b169152816c",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/domain/Favorite.java": {
+    "mtime": 1797010640.3269563,
+    "seen": 1797011512.864165,
+    "ast_hash": "9e0d82059877fb9aa52e6fc4fe581385",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/domain/OrderItem.java": {
+    "mtime": 1797010648.791982,
+    "seen": 1797011512.8641658,
+    "ast_hash": "7d3f3cb551839f29ef69c7b2ee93825a",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/domain/OrderStatus.java": {
+    "mtime": 1797010617.871053,
+    "seen": 1797011512.8641667,
+    "ast_hash": "8becbe386256a1105744104b36ef9379",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/domain/OrderStatusLog.java": {
+    "mtime": 1797010651.1171262,
+    "seen": 1797011512.8641675,
+    "ast_hash": "880e6bc9d48214e6d410662bc0550067",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/domain/PriceHistory.java": {
+    "mtime": 1797010632.1737206,
+    "seen": 1797011512.864168,
+    "ast_hash": "2215a559b58345e15831d46c5fea213c",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/domain/Product.java": {
+    "mtime": 1797010628.2562163,
+    "seen": 1797011512.8641686,
+    "ast_hash": "4bdd762a0c202582d704b9667522b7ba",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/domain/ProductImage.java": {
+    "mtime": 1797010630.042065,
+    "seen": 1797011512.8641694,
+    "ast_hash": "fb2c873de84c81190eae60fd391bf164",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/domain/Role.java": {
+    "mtime": 1797010617.3797395,
+    "seen": 1797011512.8641703,
+    "ast_hash": "65c959a723dc0a333400906aedffb299",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/domain/UserAccount.java": {
+    "mtime": 1797010620.877131,
+    "seen": 1797011512.864171,
+    "ast_hash": "8d5f6a75142f690a095245363e925e0b",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/domain/WishlistItem.java": {
+    "mtime": 1797010642.369212,
+    "seen": 1797011512.8641717,
+    "ast_hash": "89ed8d7191de2b136896f1f5fadbd5b2",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/repo/AuditLogRepository.java": {
+    "mtime": 1797010673.9431145,
+    "seen": 1797011512.8641725,
+    "ast_hash": "c2a8169fbe1f02096cfd09b4016d1647",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/repo/CartRepository.java": {
+    "mtime": 1797010667.6895,
+    "seen": 1797011512.8641734,
+    "ast_hash": "d337ce605bf6c38c27c34f3018c8590c",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/repo/CategoryRepository.java": {
+    "mtime": 1797010658.5741644,
+    "seen": 1797011512.8641741,
+    "ast_hash": "388b1c984be91f0923ed6ceee8d99334",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/repo/ContactMessageRepository.java": {
+    "mtime": 1797010674.8262427,
+    "seen": 1797011512.8641746,
+    "ast_hash": "149b036bde07aeb64032569a63a10a55",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/repo/DiscountHistoryRepository.java": {
+    "mtime": 1797010665.9608383,
+    "seen": 1797011512.8641753,
+    "ast_hash": "05710a253a86fb17d35368acad988721",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/repo/FavoriteRepository.java": {
+    "mtime": 1797010751.2187405,
+    "seen": 1797011512.864176,
+    "ast_hash": "3100a46dc1f21d866fb37521efef5476",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/repo/OrderRepository.java": {
+    "mtime": 1797010749.6979854,
+    "seen": 1797011512.864177,
+    "ast_hash": "003aaca48e25f94c4a31dbe4c7dc681b",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/repo/OrderStatusLogRepository.java": {
+    "mtime": 1797010673.0416095,
+    "seen": 1797011512.8641777,
+    "ast_hash": "7caf1eec7e7ff54c855822c6fbbfb3c6",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/repo/PriceHistoryRepository.java": {
+    "mtime": 1797010665.075498,
+    "seen": 1797011512.8641782,
+    "ast_hash": "40420a93d22cf04abd75b6f3d172e44e",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/repo/ProductImageRepository.java": {
+    "mtime": 1797010664.193871,
+    "seen": 1797011512.864179,
+    "ast_hash": "57a9c90573aa471190f9045e255af776",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/repo/ProductRepository.java": {
+    "mtime": 1797010748.8065085,
+    "seen": 1797011512.8641796,
+    "ast_hash": "a97be097133b8def4d19f91433c3deb1",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/repo/UserAccountRepository.java": {
+    "mtime": 1797010754.0192947,
+    "seen": 1797011512.8641806,
+    "ast_hash": "4b1bc849399d07b6d9c0376473474589",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/repo/WishlistRepository.java": {
+    "mtime": 1797010752.7803638,
+    "seen": 1797011512.8641813,
+    "ast_hash": "c250906b5697e9c47561330330dd3bd7",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/service/AdminQueryService.java": {
+    "mtime": 1797010915.6627388,
+    "seen": 1797011512.864182,
+    "ast_hash": "0db29f95470c34db45b55d215063f00e",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/service/AuditService.java": {
+    "mtime": 1797010791.0178654,
+    "seen": 1797011512.8641825,
+    "ast_hash": "6ff2d744a2b36b9cad8e4c749bb17e45",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/service/AuthService.java": {
+    "mtime": 1797010830.4206762,
+    "seen": 1797011512.8641832,
+    "ast_hash": "af5e4a27f6e9a99d98c651186b506ffe",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/service/CartService.java": {
+    "mtime": 1797011229.938061,
+    "seen": 1797011512.8641841,
+    "ast_hash": "a78eb94f508a273bbff5f9f678a1f68b",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/service/CategoryService.java": {
+    "mtime": 1797010841.4335816,
+    "seen": 1797011512.864185,
+    "ast_hash": "878d01fe32a0f1900409680c997a8363",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/service/ContactService.java": {
+    "mtime": 1797010906.2067716,
+    "seen": 1797011512.8641856,
+    "ast_hash": "f884f2c866361bc2984bb704de27fd65",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/service/CurrentUser.java": {
+    "mtime": 1797010792.95039,
+    "seen": 1797011512.8641863,
+    "ast_hash": "33cbeb71e4b211be4dc14cd57545e189",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/service/FavoriteService.java": {
+    "mtime": 1797011238.1077716,
+    "seen": 1797011512.8641872,
+    "ast_hash": "aedd368dadc35c3a7e6c81183a6e7e24",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/service/FileStorageService.java": {
+    "mtime": 1797010789.3313663,
+    "seen": 1797011512.864188,
+    "ast_hash": "f98a95ce0ae2344ed31b06cb8fb8e35a",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/service/OrderService.java": {
+    "mtime": 1797010902.9706395,
+    "seen": 1797011512.8641887,
+    "ast_hash": "19fb96a01bf91d76be2512d25136abe2",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/service/PriceCalculator.java": {
+    "mtime": 1797010776.8698313,
+    "seen": 1797011512.8641894,
+    "ast_hash": "889d1b2774720a287438257754aaaae3",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/service/ProductService.java": {
+    "mtime": 1797011229.4619074,
+    "seen": 1797011512.86419,
+    "ast_hash": "f91c77515d10337e0c673cb115404af1",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/service/ProductViews.java": {
+    "mtime": 1797011220.7125945,
+    "seen": 1797011512.864191,
+    "ast_hash": "96c1e1ef42cc77e3dae45c4dc6b551c2",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/service/Slugs.java": {
+    "mtime": 1797010778.217556,
+    "seen": 1797011512.8641915,
+    "ast_hash": "729bcafecce298aa84278d9c1a8748b5",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/service/Texts.java": {
+    "mtime": 1797010778.909102,
+    "seen": 1797011512.8641922,
+    "ast_hash": "61c4cb1474b3338da9ab1e43ceb9a020",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/web/AdminController.java": {
+    "mtime": 1797010947.8401532,
+    "seen": 1797011512.864193,
+    "ast_hash": "2fa1577a1abc0fddf91106a6c21cd36c",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/web/ApiException.java": {
+    "mtime": 1797010756.5543625,
+    "seen": 1797011512.8641937,
+    "ast_hash": "40b3db1a9e447825bd5d940b4e3e3a6f",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/web/AuthController.java": {
+    "mtime": 1797010921.7611995,
+    "seen": 1797011512.8641946,
+    "ast_hash": "bd451254b33e5850e3a2648b91effd8a",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/web/CatalogController.java": {
+    "mtime": 1797010925.728912,
+    "seen": 1797011512.8641953,
+    "ast_hash": "63e6f4f8c6656b11b50ae0487674fba3",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/web/ContactController.java": {
+    "mtime": 1797010935.3988595,
+    "seen": 1797011512.864196,
+    "ast_hash": "983171c4edf1f6f204611ead9673cb24",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/web/GlobalExceptionHandler.java": {
+    "mtime": 1797010761.2695663,
+    "seen": 1797011512.8641968,
+    "ast_hash": "9542dff1d474c25733609e42f8e6038d",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/web/OrderController.java": {
+    "mtime": 1797010933.8060536,
+    "seen": 1797011512.8641975,
+    "ast_hash": "f3bdf99de7fa4190f8cc20cc838c697a",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/web/ShopController.java": {
+    "mtime": 1797010931.0079746,
+    "seen": 1797011512.8641982,
+    "ast_hash": "8d3f46e4098f632a5b6f315d8b319889",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/web/dto/AuthDtos.java": {
+    "mtime": 1797010768.6885307,
+    "seen": 1797011512.864199,
+    "ast_hash": "c68b326ea367ed29a4aa2d9c02c945e0",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/web/dto/CatalogDtos.java": {
+    "mtime": 1797011218.0617778,
+    "seen": 1797011512.8641996,
+    "ast_hash": "92af08e84808702610d4e6173b061d1d",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/ba/riboshop/web/dto/ShopDtos.java": {
+    "mtime": 1797010774.336556,
+    "seen": 1797011512.8642,
+    "ast_hash": "aa36f5c02de36a7a309a0759253754a6",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/ba/riboshop/service/PriceCalculatorTest.java": {
+    "mtime": 1797010781.2893567,
+    "seen": 1797011512.864201,
+    "ast_hash": "59061939229419d4ba812d9afb1a147f",
+    "semantic_hash": ""
+  },
+  "frontend/eslint.config.js": {
+    "mtime": 1797010044.2116756,
+    "seen": 1797011512.8642018,
+    "ast_hash": "ee27e3c5b6388295a8fee3c42272f78f",
+    "semantic_hash": ""
+  },
+  "frontend/package.json": {
+    "mtime": 1797010567.911815,
+    "seen": 1797011512.8642025,
+    "ast_hash": "d5b737e2ce2702cccdd8c6d109cd0054",
+    "semantic_hash": ""
+  },
+  "frontend/src/App.css": {
+    "mtime": 1797010044.1815822,
+    "seen": 1797011512.864203,
+    "ast_hash": "3061aee6b63300763d91be8ff5432a42",
+    "semantic_hash": ""
+  },
+  "frontend/src/App.jsx": {
+    "mtime": 1797011253.5383358,
+    "seen": 1797011512.8642037,
+    "ast_hash": "2e20aee8b34715a245028211ba4af602",
+    "semantic_hash": ""
+  },
+  "frontend/src/admin.jsx": {
+    "mtime": 1797011234.0683541,
+    "seen": 1797011512.864205,
+    "ast_hash": "522a518dea384d88481a4906ad7d8926",
+    "semantic_hash": ""
+  },
+  "frontend/src/api.js": {
+    "mtime": 1797011012.5305488,
+    "seen": 1797011512.8642056,
+    "ast_hash": "da3a85785cf2cb79536a016069b0d47c",
+    "semantic_hash": ""
+  },
+  "frontend/src/components.jsx": {
+    "mtime": 1797011409.143326,
+    "seen": 1797011512.864206,
+    "ast_hash": "9d61ee2159504fc3194f9b0a9f6af651",
+    "semantic_hash": ""
+  },
+  "frontend/src/context.jsx": {
+    "mtime": 1797011037.1131675,
+    "seen": 1797011512.8642068,
+    "ast_hash": "aa29f4f4e25250ba41a4e5ecad9aa09b",
+    "semantic_hash": ""
+  },
+  "frontend/src/i18n.js": {
+    "mtime": 1797011029.4496465,
+    "seen": 1797011512.8642075,
+    "ast_hash": "ee48a0aa971e64815db2409705fe2304",
+    "semantic_hash": ""
+  },
+  "frontend/src/index.css": {
+    "mtime": 1797010044.192582,
+    "seen": 1797011512.8642085,
+    "ast_hash": "5b279198522c90c7353a1ac51a6d89c7",
+    "semantic_hash": ""
+  },
+  "frontend/src/main.jsx": {
+    "mtime": 1797011167.8885708,
+    "seen": 1797011512.864209,
+    "ast_hash": "e4da122d1578e556aa6fba2449e3c739",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages.jsx": {
+    "mtime": 1797011172.554607,
+    "seen": 1797011512.8642097,
+    "ast_hash": "291f03b90b5dcccb9d8f675fdc8db77f",
+    "semantic_hash": ""
+  },
+  "frontend/src/site.js": {
+    "mtime": 1797011013.7891498,
+    "seen": 1797011512.8642104,
+    "ast_hash": "c8eba3d9e9e0befeaf67a8bd83b4aa5c",
+    "semantic_hash": ""
+  },
+  "frontend/src/styles.css": {
+    "mtime": 1797011429.9332561,
+    "seen": 1797011512.864211,
+    "ast_hash": "c276756711fa86b58167ddded68c70bd",
+    "semantic_hash": ""
+  },
+  "frontend/vite.config.js": {
+    "mtime": 1797011005.2306244,
+    "seen": 1797011512.864212,
+    "ast_hash": "cd7205f6dba926ce59e398eebd81a03f",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1797011347.9745986,
+    "seen": 1797011512.8642125,
+    "ast_hash": "07048a609be10490a437c2711faf937c",
+    "semantic_hash": ""
+  },
+  "frontend/README.md": {
+    "mtime": 1797010044.268747,
+    "seen": 1797011512.8642132,
+    "ast_hash": "a310fedf2f880561dc04aecc83f92be4",
+    "semantic_hash": ""
+  },
+  "frontend/index.html": {
+    "mtime": 1797011006.5950785,
+    "seen": 1797011512.864214,
+    "ast_hash": "18bccd99d94687282ddf692f3d15ca2d",
+    "semantic_hash": ""
+  },
+  "frontend/public/favicon.svg": {
+    "mtime": 1797011009.9982052,
+    "seen": 1797011512.864215,
+    "ast_hash": "038537845481251b81d9cc3efa5c4efd",
+    "semantic_hash": ""
+  },
+  "frontend/public/vite.svg": {
+    "mtime": 1797010044.298895,
+    "seen": 1797011512.8642154,
+    "ast_hash": "8e3a10e157f75ada21ab742c022d5430",
+    "semantic_hash": ""
+  },
+  "frontend/src/assets/react.svg": {
+    "mtime": 1797010044.286894,
+    "seen": 1797011512.8642168,
+    "ast_hash": "f0402b67b6ce880f65666bb49e841696",
+    "semantic_hash": ""
+  },
+  "frontend/package-lock.json": {
+    "mtime": 1797010567.9328158,
+    "seen": 1797011512.8642175,
+    "ast_hash": "6c3ddce0c06330d53e4ca66260d9daf6",
+    "semantic_hash": ""
+  }
+}
